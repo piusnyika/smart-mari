@@ -199,7 +199,7 @@ users/{uid}
 ## Developer
 
 **Pius Tafadzwa Nyika**
-support@smartmari.app
+info@piusnyika.co.zw
 
 ---
 
